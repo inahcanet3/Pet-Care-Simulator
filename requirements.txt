@@ -1,0 +1,3 @@
+# The application uses Python's standard library (Tkinter and SQLite).
+# PyInstaller is used only when creating the Windows executable.
+pyinstaller>=6.0
